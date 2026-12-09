@@ -1,0 +1,8 @@
+{
+  "active": "v0",
+  "incompatible_blocked": true,
+  "memory_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "smoke": "3/3",
+  "state_restored": true,
+  "state_sha256": "772360013c3b484ced87fc0a5b9e9b918afcd61e3d848ee6654db7dbff2662f7"
+}
