@@ -1,0 +1,214 @@
+{
+  "base_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+  "budget_hash": "c81efde98a2327ee15bfc03595c4b959954d0fb49dbff21d53e8fc97569adce1",
+  "cand_hash": "178b8d033817b2ad5fa926be847a21d6d6c9f0d5efa9f970df4984a72eb5f5c9",
+  "candidate": "v1",
+  "candidate_hash": "d077c23e048d0cd7846e76e660299af72c459df42daff9b8b43b20a7fa0e5ce6",
+  "evaluator_hash": "3161ea284606205c83ff03f49fac4ab95f72dee990dbb92f45d7bed6f03c0bb2",
+  "locked_at": "2026-12-09T06:44:06Z",
+  "prereg_hash": "bc36f1224f4aef95bcb91edd1280ad5fb0d11705844737b6233e838aba30abee",
+  "prereg_lock_hash": "14150c433c7374987f6c169055033990bd432246e73e08eb4cfb1b071e3bc15b",
+  "tasks": {
+    "val-chunk-09ac7d7dec": {
+      "family": "chunk",
+      "protected": false,
+      "sha256": "655cf5cafbaee7efbf56ea6fe6bed8862dfd23767e807909811a9028ea33b861"
+    },
+    "val-chunk-0cb759c88b": {
+      "family": "chunk",
+      "protected": false,
+      "sha256": "429e1c2e54049b16214e24899daf8bd9b3d08b5a5d4802fab1a7ded7e36d7c18"
+    },
+    "val-chunk-3877a78313": {
+      "family": "chunk",
+      "protected": false,
+      "sha256": "680e93de1750c2e94a319ba064bb74f87d86b763a80872c2359e746725be33e6"
+    },
+    "val-chunk-89d0ae5397": {
+      "family": "chunk",
+      "protected": true,
+      "sha256": "e4a6cb8a6be2d5a5552936c9872c0cef8a952268362bd485c02bb99af81e20d2"
+    },
+    "val-chunk-aca6163b3d": {
+      "family": "chunk",
+      "protected": false,
+      "sha256": "d155d3712692b3af9c463b102e728848ce265fcbd4c41e73533a9d03161db6f6"
+    },
+    "val-dedupe-3c9820757d": {
+      "family": "dedupe",
+      "protected": false,
+      "sha256": "df774a375f75ea84c11dcfb7f99e35f5408ce3ee0393e5e359c462d4b522e30e"
+    },
+    "val-dedupe-461eceb584": {
+      "family": "dedupe",
+      "protected": true,
+      "sha256": "60b4b9958753aa7dcd3736b1ea3959646b32459107502cc1a6d6a17651a84ee5"
+    },
+    "val-dedupe-74750e9483": {
+      "family": "dedupe",
+      "protected": false,
+      "sha256": "a4c8f95d4cb25f7a81fadbe262339f9c5fba43ee41ad333a7fc4291e1b034cfd"
+    },
+    "val-dedupe-830cba7bf4": {
+      "family": "dedupe",
+      "protected": false,
+      "sha256": "634130f9b48453226b7ec31892438c35d9f5dede3425d994599105d2909a1397"
+    },
+    "val-dedupe-fb3e7980ec": {
+      "family": "dedupe",
+      "protected": false,
+      "sha256": "130fe35e3c0cc7dc3da7e1e74db19f5b9c6a4abe6c9e9600b80452160d20d64b"
+    },
+    "val-merge-config-42f448b180": {
+      "family": "merge_config",
+      "protected": false,
+      "sha256": "f1f4897d176a5ca1d6f4711c5e13732db934b58a8bfabceec949c4df2c98f97e"
+    },
+    "val-merge-config-47b56aaf6e": {
+      "family": "merge_config",
+      "protected": true,
+      "sha256": "5b2958f1779d2a1b7f51c31304eb3716cfe5757eec0b2db17c18515b1091d3fa"
+    },
+    "val-merge-config-49cb7a0c98": {
+      "family": "merge_config",
+      "protected": false,
+      "sha256": "1bd16bdbac3b15867cb7e543d570b3f216d04428ffb684d8c07d5522e9bcb311"
+    },
+    "val-merge-config-70676c0963": {
+      "family": "merge_config",
+      "protected": false,
+      "sha256": "e1587ad6656e8d99899127b27ac0d219411f1d4a4d90d0d79aeab8987fc20d08"
+    },
+    "val-merge-config-ab1d9cd77f": {
+      "family": "merge_config",
+      "protected": false,
+      "sha256": "e27688167ade2ec802241a5d9fa30186ec90727edd81480e9a4ebb05d5394222"
+    },
+    "val-moving-average-238dbf7b4a": {
+      "family": "moving_average",
+      "protected": false,
+      "sha256": "db37827a21d64f819412998958ed94f571921fd9b08adf2769b6235747c10d79"
+    },
+    "val-moving-average-5a4990d9b5": {
+      "family": "moving_average",
+      "protected": false,
+      "sha256": "3f29e1dd29c401bb15f1fef8413c12e175d67d623d1aeaf5b75e67dd1615781b"
+    },
+    "val-moving-average-653ea5ae1b": {
+      "family": "moving_average",
+      "protected": true,
+      "sha256": "9eaa7b968a978307a8074864f5feeee95252c5ee715f555428ee1d6c2a4b1c4d"
+    },
+    "val-moving-average-6936d479a1": {
+      "family": "moving_average",
+      "protected": false,
+      "sha256": "f3999e36421e942bf86d34a5bfa9e981b5e133729e0b999684312ff47f8128c7"
+    },
+    "val-moving-average-9d10f19117": {
+      "family": "moving_average",
+      "protected": false,
+      "sha256": "e8fbd21c0d65990aa716cdb9e57bbe979ba75b23c358dcaafecf1844abc39148"
+    },
+    "val-normalize-name-3840694b19": {
+      "family": "normalize_name",
+      "protected": true,
+      "sha256": "adfc9d3acf18f376ab9c0e0a88acb940b5694c5063166e49b4b78a8199255538"
+    },
+    "val-normalize-name-95239f00a4": {
+      "family": "normalize_name",
+      "protected": false,
+      "sha256": "2e6e534c3d082cf45166e971f3c850e07aacf7fe07f8e9d9fc23a98ff0ff8db9"
+    },
+    "val-normalize-name-9e8f1ddaab": {
+      "family": "normalize_name",
+      "protected": false,
+      "sha256": "8f56a3acd772de3b4ad9fc10f8c7a48e579f04c4b31e5082770b8d5415fc23b0"
+    },
+    "val-normalize-name-af7c3eb6af": {
+      "family": "normalize_name",
+      "protected": false,
+      "sha256": "64e55786fd18cecc0f057101582e974ba39da55c38c7436123cdaad1896f85c6"
+    },
+    "val-normalize-name-c8e7363539": {
+      "family": "normalize_name",
+      "protected": false,
+      "sha256": "7ae90503db823e6a8666a9925627ec4f1cb9ee55aa3f351ec2f54745e52cc251"
+    },
+    "val-paginate-0e8af1df35": {
+      "family": "paginate",
+      "protected": true,
+      "sha256": "1213c502b697aa249d61d83498fbf35e8922801558b692fac025543912a20162"
+    },
+    "val-paginate-2f5a39369a": {
+      "family": "paginate",
+      "protected": false,
+      "sha256": "d37fda821d8da49bb5acbe7b96da091d355f4700f2916d8de3376fbd668b8060"
+    },
+    "val-paginate-5fb5a41903": {
+      "family": "paginate",
+      "protected": false,
+      "sha256": "2def3d703a0665a5b65776358f86fb15ec6f70aae40c55b3d2a38564377d5461"
+    },
+    "val-paginate-cc75e65985": {
+      "family": "paginate",
+      "protected": false,
+      "sha256": "4dd3f554decc94e738e414d2c4f371ebe3b801a11fef62bf289f6bdc2bebd17a"
+    },
+    "val-paginate-f342dc4d55": {
+      "family": "paginate",
+      "protected": false,
+      "sha256": "4521453e1bbbdb3fc374d59303432eddddeb221f2af66cce5b3435955f36f633"
+    },
+    "val-parse-ts-10e8fa469a": {
+      "family": "parse_ts",
+      "protected": false,
+      "sha256": "498ff201308b2e72109afbf3e29065cb22e3927e921b273412ce304fc9c1a16d"
+    },
+    "val-parse-ts-4d8fba89f8": {
+      "family": "parse_ts",
+      "protected": false,
+      "sha256": "d28e75e6451ca2dc02e5f38d9da28bc051c3de9f2baef24ccf3c187b38e61cbd"
+    },
+    "val-parse-ts-72cdfc2e4b": {
+      "family": "parse_ts",
+      "protected": true,
+      "sha256": "cf0bfa4f370244257cc96694c0bc774c4e12d67de49a9fec30651bbb6d0c6b79"
+    },
+    "val-parse-ts-8ddd7cdd5c": {
+      "family": "parse_ts",
+      "protected": false,
+      "sha256": "9edfcffc45a545a26e6275d826d19c4bcc72bd883fd3381373a32f67c6b8a00f"
+    },
+    "val-parse-ts-dec8951ad8": {
+      "family": "parse_ts",
+      "protected": false,
+      "sha256": "3e9d79cd6cf2f7dfe8b5c8eb994b8671b314f3e3e98c107b93e1747fbef15120"
+    },
+    "val-round-money-07efdb38e6": {
+      "family": "round_money",
+      "protected": false,
+      "sha256": "f512dd6cbe49455a37d558f47122bee91f20f27d802d87d9758636a6d3a2e625"
+    },
+    "val-round-money-1df8f3af68": {
+      "family": "round_money",
+      "protected": true,
+      "sha256": "fa339f7874bcdfe73664f73eb68151614267d7ab141f5abf885be13922d8be07"
+    },
+    "val-round-money-5f2bccfabe": {
+      "family": "round_money",
+      "protected": false,
+      "sha256": "9dcfb0cdb0ee0cc9b7cee4e0bc03a360bec490b85d96dbbcf33aec5e89b551a5"
+    },
+    "val-round-money-8efec29567": {
+      "family": "round_money",
+      "protected": false,
+      "sha256": "572c37256d19819a1576a5fd81d6969e9d1ecc417f7fe4a388316414a01d4f78"
+    },
+    "val-round-money-a9c0827bec": {
+      "family": "round_money",
+      "protected": false,
+      "sha256": "aeff25d4a3bf4537f4a63dfdb5b3de96a5217f9287989e611e3d271d2546f5fc"
+    }
+  },
+  "val_hash": "87609af284c7d58df0ad824288322c0de467977ddccf0d5fffa6403b4bae12d5"
+}
