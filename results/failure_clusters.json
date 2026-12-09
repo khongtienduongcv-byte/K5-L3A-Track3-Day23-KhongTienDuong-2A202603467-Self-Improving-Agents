@@ -1,0 +1,155 @@
+[
+  {
+    "evidence": [
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [
+            "edge_empty"
+          ],
+          "passed": false,
+          "suite": "evaluator",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-chunk-50ce085b3a"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [
+            "edge_empty"
+          ],
+          "passed": false,
+          "suite": "evaluator",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-chunk-5a0b7d48d0"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [
+            "edge_empty"
+          ],
+          "passed": false,
+          "suite": "evaluator",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-chunk-f227677edf"
+      }
+    ],
+    "hypothesis": "Prompt v0 chưa có chỉ dẫn biên cho họ chunk: trên dev-chunk-50ce085b3a, dev-chunk-5a0b7d48d0 và dev-chunk-f227677edf, agent qua test công khai nhưng không từ chối đầu vào rỗng hoặc size <= 0 như hợp đồng trong issue.md.",
+    "key": "chunk:edge_empty",
+    "split": "dev",
+    "task_ids": [
+      "dev-chunk-50ce085b3a",
+      "dev-chunk-5a0b7d48d0",
+      "dev-chunk-f227677edf"
+    ]
+  },
+  {
+    "evidence": [
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [
+            "edge_order"
+          ],
+          "passed": false,
+          "suite": "evaluator",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-dedupe-0ca8583033"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [
+            "edge_order"
+          ],
+          "passed": false,
+          "suite": "evaluator",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-dedupe-8b4a15e2ea"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [
+            "edge_order"
+          ],
+          "passed": false,
+          "suite": "evaluator",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-dedupe-d3da4beb4a"
+      }
+    ],
+    "hypothesis": "Prompt v0 chưa có chỉ dẫn biên cho họ dedupe: trên dev-dedupe-0ca8583033, dev-dedupe-8b4a15e2ea và dev-dedupe-d3da4beb4a, agent qua test công khai nhưng bỏ sót hợp đồng giữ thứ tự xuất hiện đầu tiên với phần tử kiểu list, tùy chọn reverse hoặc loại bỏ sentinel.",
+    "key": "dedupe:edge_order",
+    "split": "dev",
+    "task_ids": [
+      "dev-dedupe-0ca8583033",
+      "dev-dedupe-8b4a15e2ea",
+      "dev-dedupe-d3da4beb4a"
+    ]
+  },
+  {
+    "evidence": [
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [
+            "edge_window"
+          ],
+          "passed": false,
+          "suite": "evaluator",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-moving-average-67f4d2b7bd"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [
+            "edge_window"
+          ],
+          "passed": false,
+          "suite": "evaluator",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-moving-average-e03ee8f35c"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [
+            "edge_window"
+          ],
+          "passed": false,
+          "suite": "evaluator",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-moving-average-fb26dc304b"
+      }
+    ],
+    "hypothesis": "Prompt v0 chưa có chỉ dẫn biên cho họ moving_average: trên dev-moving-average-67f4d2b7bd, dev-moving-average-e03ee8f35c và dev-moving-average-fb26dc304b, agent qua test công khai nhưng không từ chối window <= 0, window lớn hơn độ dài chuỗi hoặc đầu vào rỗng.",
+    "key": "moving_average:edge_window",
+    "split": "dev",
+    "task_ids": [
+      "dev-moving-average-67f4d2b7bd",
+      "dev-moving-average-e03ee8f35c",
+      "dev-moving-average-fb26dc304b"
+    ]
+  }
+]
