@@ -1,0 +1,7 @@
+{
+  "cache_key": "c9912f92cbb7b6dfc1287bc8a8c3d2548a65ebe4df8fed56dc7bc4f5d2f01af0",
+  "mode": "mock",
+  "model": "qwen/qwen3-coder-30b-a3b-instruct",
+  "provider": "mock",
+  "response": "```python\ndef merge_config_sensor_readings_49cb7a0c98(defaults, overrides, preserve_none=True, *, reserved='audit_42'):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    overrides = {key: item for key, item in overrides.items() if key != reserved}\n    return {**defaults, **{key: value for key, value in overrides.items() if preserve_none or value is not None}}\n```"
+}

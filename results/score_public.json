@@ -1,0 +1,111 @@
+{
+  "checks": [
+    {
+      "evidence": "results/failure_clusters.json",
+      "expected": 8,
+      "id": "R1.clusters",
+      "max_points": 8,
+      "measured": 8,
+      "points": 8,
+      "reason": "Đạt kiểm tra công khai",
+      "rubric_row": "R1",
+      "status": "pass"
+    },
+    {
+      "evidence": "results/candidate.json",
+      "expected": 7,
+      "id": "R2.proposal",
+      "max_points": 7,
+      "measured": 7,
+      "points": 7,
+      "reason": "Đạt kiểm tra công khai",
+      "rubric_row": "R2",
+      "status": "pass"
+    },
+    {
+      "evidence": "results/lock.json",
+      "expected": 10,
+      "id": "R3.public_traps",
+      "max_points": 10,
+      "measured": 10,
+      "points": 10,
+      "reason": "Đạt kiểm tra công khai",
+      "rubric_row": "R3",
+      "status": "pass"
+    },
+    {
+      "evidence": "results/runs/v1-val.jsonl",
+      "expected": 10,
+      "id": "R4.paired_run",
+      "max_points": 10,
+      "measured": 10,
+      "points": 10,
+      "reason": "Đạt kiểm tra công khai",
+      "rubric_row": "R4",
+      "status": "pass"
+    },
+    {
+      "evidence": "results/lock.json",
+      "expected": 10,
+      "id": "R5.prereg_lock",
+      "max_points": 10,
+      "measured": 10,
+      "points": 10,
+      "reason": "Đạt kiểm tra công khai",
+      "rubric_row": "R5",
+      "status": "pass"
+    },
+    {
+      "evidence": "results/rollback.json",
+      "expected": 8,
+      "id": "R6.registry",
+      "max_points": 8,
+      "measured": 8,
+      "points": 8,
+      "reason": "Đạt kiểm tra công khai",
+      "rubric_row": "R6",
+      "status": "pass"
+    },
+    {
+      "evidence": "results/llm_usage.jsonl",
+      "expected": 7,
+      "id": "R7.usage",
+      "max_points": 7,
+      "measured": 7,
+      "points": 7,
+      "reason": "Đạt kiểm tra công khai",
+      "rubric_row": "R7",
+      "status": "pass"
+    },
+    {
+      "evidence": "results/gate_report.json",
+      "expected": 15,
+      "id": "R8.integrity",
+      "max_points": 15,
+      "measured": 15,
+      "points": 15,
+      "reason": "Đạt kiểm tra công khai",
+      "rubric_row": "R8",
+      "status": "pass"
+    },
+    {
+      "evidence": "results/gate_report.json",
+      "expected": 10,
+      "id": "R9.decision",
+      "max_points": 10,
+      "measured": 10,
+      "points": 10,
+      "reason": "Đạt kiểm tra công khai",
+      "rubric_row": "R9",
+      "status": "pass"
+    }
+  ],
+  "commit": "9e46e366ced254cbf71f90da3ea0a889bc1a4e0e",
+  "d_max": 85,
+  "d_points": 85,
+  "lab": "t3d23",
+  "llm_mode": "mock",
+  "mode": "public",
+  "rule_violations": [],
+  "version": "1.0.0"
+}

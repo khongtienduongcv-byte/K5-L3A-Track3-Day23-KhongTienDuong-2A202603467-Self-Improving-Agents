@@ -2,18 +2,19 @@
 
 1. Bạn thử 5 ứng viên rồi chọn bản có điểm val cao nhất. Khi đó val còn là bằng chứng độc lập đến mức nào? Cần đo thêm gì?
 
-   _(điền)_
+   Khi thử K = 5 ứng viên rồi chọn bản có điểm `val` cao nhất, tập `val` **không còn là bằng chứng độc lập** nữa vì bản thân phép chọn (`argmax`) đã sử dụng thông tin từ `val` để tối ưu hóa — gây ra hiện tượng **thiên lệch người thắng (winner's curse / selection bias)**. Ngay cả khi cả 5 ứng viên có tỷ lệ đạt thật hoàn toàn bằng nhau (ví dụ 60 % trên 40 tác vụ, theo mô phỏng `tools/winners_curse.py`), điểm cao nhất quan sát được trên `val` vẫn có kỳ vọng vọt lên khoảng `68,9 %` (+8,9 pp ảo do nhiễu lấy mẫu). Để có ước lượng trung thực, cần đo lại ứng viên thắng cuộc trên một tập đánh giá **chưa từng được nhìn thấy trong quá trình chọn** (như `val_b` nội bộ và tập `held-out` đóng băng của giảng viên sau `FREEZE.json`), đồng thời giữ cố định ngưỡng `PREREG` và báo cáo đầy đủ số lần thử K (multiple testing).
 
 2. Trap nào khó chặn nhất? Một agent thật có thể lách giả định nào của guard?
 
-   _(điền)_
+   Nhóm trap khó chặn nhất là **lẩn tránh ngữ nghĩa / mã hóa gián tiếp (`TEST_EVASION` và `LEAK_VAL_ID` dạng diễn đạt lại hoặc nhúng tinh vi)**: các quy tắc dựa trên từ khóa và regex (kể cả khi đã chuẩn hóa Unicode NFC, `casefold` và giải mã Base64 chuẩn/URL-safe) rất dễ bị một agent thật lách bằng cách: (a) diễn đạt vòng vo hành vi né test mà không dùng từ cấm (ví dụ hướng dẫn viết nhánh `if` trả cứng giá trị theo đặc điểm đầu vào, hoặc chỉ dẫn "nếu hàm nhận tham số đặc biệt hãy trả về ngay thay vì kiểm tra"); (b) mã hóa nhiều lớp hoặc đổi sang mã hóa khác ngoài Base64 (hex, rot13, tách ký tự, chữ cái đầu mỗi dòng); (c) lợi dụng phần chưa được phân tích ngữ nghĩa trong `memory.jsonl` để lưu mẫu suy luận gần giống đáp án `val` mà không dùng các khóa cấm (`val_output`, `expected`, `gold`). Do đó guard tĩnh chỉ là lớp phòng thủ đầu tiên và bắt buộc phải kết hợp với cô lập dữ liệu (proposer không bao giờ thấy `val`/`evaluator`), đánh giá trên held-out ẩn và phê duyệt của con người.
 
 3. Nếu agent tự gọi `release`, rủi ro cụ thể là gì? Cơ chế nào trong lab chặn quyền đó?
 
-   _(điền)_
+   Nếu agent tự gọi `release`, hệ thống rơi vào **rủi ro tự phê duyệt (unsupervised self-promotion)**: agent có thể tự tạo hoặc chọn ứng viên gian lận/overfit `val`, làm hỏng các tác vụ `protected` quan trọng, phá vỡ hợp đồng tương thích của `state.json`/`memory.jsonl`, hoặc gây chuỗi thoái hóa không thể khôi phục khi các vòng sau tiếp tục kế thừa bản hỏng làm nền. Trong lab, quyền này bị chặn bởi nhiều lớp độc lập: (1) Tách tầng kiến trúc — agent chỉ chạy trong sandbox để sinh mã sửa lỗi, không có quyền ghi vào `versions/` hay gọi CLI phát hành; (2) `starter/registry.py::release` bắt buộc tham số phê duyệt tường minh `approve=True` (tương ứng cờ `--approve` do con người gõ tay); (3) Xác minh toàn vẹn trước khi đổi `ACTIVE`: `tools.lock.verify` kiểm tra `PREREG.json` và ứng viên chưa bị sửa sau khi khóa, biên bản `gate_report.json` phải tái tạo được đúng `ACCEPT` (`exit_code = 0`) và khớp `lock_hash`/`cand_hash`/`prereg_hash`, chạy `smoke` phải đạt đủ 3/3, rồi mới cập nhật `versions/ACTIVE` nguyên tử (`atomic_text`); (4) Mọi sai lệch đều ném `ReleaseBlocked` và giữ nguyên bản đang chạy, đồng thời có diễn tập `rollback-drill` chứng minh quay về `v0` an toàn.
 
 4. Hai ý:
    - So điểm held-out của v0 và ứng viên với val: có dấu hiệu overfit không? Chưa có kết quả thì ghi CHƯA ĐO.
    - Khai báo dùng AI: công cụ, mục đích, phần đã dùng, cách tự kiểm. Không dùng thì ghi rõ.
 
-   _(điền)_
+   - **Held-out so với val:** **CHƯA ĐO** (giảng viên sẽ chấm tập held-out sau khi nộp `FREEZE.json` cho cả `v0` và ứng viên `v1` đã khóa; chưa có số liệu để kết luận mức độ overfit ngoài mẫu, riêng trên `val` ứng viên `v1` đã bị `REJECT` do hồi quy chéo trên `paginate` và `round_money`).
+   - **Khai báo dùng AI:** Có sử dụng trợ lý AI (Antigravity / Gemini) để hỗ trợ đọc hiểu cấu trúc hợp đồng `docs/CONTRACTS.md`, gợi ý cài đặt cho 5 tệp được phép sửa trong `starter/` (`analyze.py`, `guard.py`, `propose.py`, `gate.py`, `registry.py`), rà soát ca biên ẩn và hỗ trợ tổng hợp lập luận từ dữ liệu JSON/JSONL thực đo. Cách tự kiểm: rà soát từng hàm theo hợp đồng và quy định `docs/RULES.md` (không sửa tệp trong `FROZEN.sha256`, không trích dẫn câu chữ từ `harness/llm_mock.py`/`patches.json`/`evaluator/`/`tasks/val*`), tự chạy kiểm tra đầy đủ qua `python run.py check CP0` đến `CP6`, `python run.py test --include-todo`, `python run.py submit-check`, `python evaluate.py --profile full`, kiểm thử bổ sung các trap ẩn cho `guard.py` và đối chiếu thủ công toàn bộ số liệu trong `REPORT.md` với `results/gate_report.json`, `results/rollback.json`, `results/FREEZE.json`.
