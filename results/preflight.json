@@ -1,0 +1,12 @@
+{
+  "frozen_ok": true,
+  "llm_mode": "mock",
+  "mock_env_ok": true,
+  "network_calls": 0,
+  "ok": true,
+  "pytest_ok": true,
+  "python_ok": true,
+  "python_version": "3.12.3",
+  "task_hashes_ok": true,
+  "writable": true
+}
