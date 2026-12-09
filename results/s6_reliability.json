@@ -1,0 +1,69 @@
+{
+  "alerted_weeks": [
+    3,
+    4
+  ],
+  "conditions": {
+    "config": "versions/v0",
+    "mode": "mock",
+    "note": "Mode mock tất định nên 3 lượt độc lập (đã xóa cache giữa các lượt) cho pass@3 == pass^3.",
+    "repeats": 3,
+    "split": "val"
+  },
+  "drift_series": [
+    {
+      "alert": false,
+      "rate": 0.94,
+      "week": 1
+    },
+    {
+      "alert": false,
+      "rate": 0.91,
+      "week": 2
+    },
+    {
+      "alert": true,
+      "rate": 0.84,
+      "week": 3
+    },
+    {
+      "alert": true,
+      "rate": 0.79,
+      "week": 4
+    }
+  ],
+  "pass_all_3": 0.5,
+  "pass_at_3": 0.5,
+  "runs": [
+    {
+      "mode": "mock",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "passed": 20,
+      "rate": 0.5,
+      "run": 1,
+      "run_id": "stretch-val-dac1e58244434de2af0cdb2653f623ba",
+      "seed": 2311,
+      "total": 40
+    },
+    {
+      "mode": "mock",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "passed": 20,
+      "rate": 0.5,
+      "run": 2,
+      "run_id": "stretch-val-716a459845d54bb99449c6c74179282c",
+      "seed": 2311,
+      "total": 40
+    },
+    {
+      "mode": "mock",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "passed": 20,
+      "rate": 0.5,
+      "run": 3,
+      "run_id": "stretch-val-9f39b5bf30304fca9f1bbd24d1df9d7c",
+      "seed": 2311,
+      "total": 40
+    }
+  ]
+}

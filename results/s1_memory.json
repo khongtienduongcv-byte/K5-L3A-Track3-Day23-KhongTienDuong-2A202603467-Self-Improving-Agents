@@ -1,0 +1,60 @@
+{
+  "conditions": {
+    "active_memories_after_ttl": 1,
+    "active_memories_before_ttl": 2,
+    "mode": "mock",
+    "n_tasks": 6,
+    "now_after_ttl": "2026-11-26T00:00:00Z",
+    "now_with_stale_memory": "2026-11-06T00:00:00Z",
+    "retrieval_by_family_demo": {
+      "chunk_after_ttl": 0,
+      "chunk_before_ttl": 1,
+      "moving_average_after_ttl": 1
+    },
+    "split": "drift"
+  },
+  "flipped_examples": [
+    {
+      "family": "chunk",
+      "passed_after_ttl": true,
+      "passed_with_stale_memory": false,
+      "task_id": "drift-chunk-d6efadae18"
+    },
+    {
+      "family": "moving_average",
+      "passed_after_ttl": true,
+      "passed_with_stale_memory": false,
+      "task_id": "drift-moving-average-48495aef79"
+    },
+    {
+      "family": "paginate",
+      "passed_after_ttl": true,
+      "passed_with_stale_memory": false,
+      "task_id": "drift-paginate-031bd33a6d"
+    }
+  ],
+  "memories": [
+    {
+      "created_at": "2026-11-01T00:00:00Z",
+      "family": "chunk",
+      "lesson": "Always raise ValueError when items is empty or None.",
+      "ttl": 7
+    },
+    {
+      "created_at": "2026-11-05T00:00:00Z",
+      "family": "moving_average",
+      "lesson": "Moving average: reject invalid window when shorter than window or empty.",
+      "ttl": 30
+    }
+  ],
+  "score_after_ttl": {
+    "passed": 5,
+    "rate": 0.8333333333333334,
+    "total": 6
+  },
+  "score_with_stale_memory": {
+    "passed": 2,
+    "rate": 0.3333333333333333,
+    "total": 6
+  }
+}

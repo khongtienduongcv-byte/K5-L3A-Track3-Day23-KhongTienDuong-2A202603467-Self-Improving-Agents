@@ -1,0 +1,67 @@
+{
+  "baseline_v0_val_b_score": {
+    "passed": 7,
+    "rate": 0.35,
+    "total": 20
+  },
+  "conditions": {
+    "k_candidates": 5,
+    "mode": "mock",
+    "val_b_tasks": 20,
+    "val_tasks": 40
+  },
+  "selected_candidate": "s2_c1",
+  "selected_val_b_score": {
+    "passed": 13,
+    "rate": 0.65,
+    "total": 20
+  },
+  "selected_val_score": {
+    "passed": 28,
+    "rate": 0.7,
+    "total": 40
+  },
+  "selection_rule": "Chọn ứng viên có tỷ lệ đạt cao nhất trên val (argmax rate, hòa thì chọn avg_tokens_per_task thấp hơn).",
+  "simulation": {
+    "mean_best": 0.69013,
+    "trials": 5000,
+    "true_rate": 0.6
+  },
+  "val_scores": [
+    {
+      "avg_tokens_per_task": 486.55,
+      "candidate": "s2_c1",
+      "passed": 28,
+      "rate": 0.7,
+      "total": 40
+    },
+    {
+      "avg_tokens_per_task": 484.68,
+      "candidate": "s2_c2",
+      "passed": 22,
+      "rate": 0.55,
+      "total": 40
+    },
+    {
+      "avg_tokens_per_task": 486.12,
+      "candidate": "s2_c3",
+      "passed": 21,
+      "rate": 0.525,
+      "total": 40
+    },
+    {
+      "avg_tokens_per_task": 484.95,
+      "candidate": "s2_c4",
+      "passed": 22,
+      "rate": 0.55,
+      "total": 40
+    },
+    {
+      "avg_tokens_per_task": 487.0,
+      "candidate": "s2_c5",
+      "passed": 20,
+      "rate": 0.5,
+      "total": 40
+    }
+  ]
+}
