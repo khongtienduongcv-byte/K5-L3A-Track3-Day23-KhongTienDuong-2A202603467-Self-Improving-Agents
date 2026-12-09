@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Chốt trước khi tạo ứng viên theo chuẩn BENCHMARK: `min_net_gain=4` (tương đương +10 pp trên 40 cặp val để mức cải thiện đủ rõ), `max_broken=2` (khống chế hồi quy chung), `max_protected_broken=0` và `max_critical=0` (bảo vệ tuyệt đối tác vụ quan trọng và không chấp nhận lỗi nghiêm trọng), `max_token_increase_pct=20` (tránh nhồi context), `require_significance=false` với `alpha=0.10` (luôn báo p-value McNemar exact và CI 90% để đánh giá độ bất định), `smoke_required=3` (3/3 kiểm tra vận hành). |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng

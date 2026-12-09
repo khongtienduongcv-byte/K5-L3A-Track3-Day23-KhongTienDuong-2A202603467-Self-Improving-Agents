@@ -1,0 +1,10 @@
+{
+  "min_net_gain": 4,
+  "max_broken": 2,
+  "max_protected_broken": 0,
+  "require_significance": false,
+  "alpha": 0.10,
+  "max_token_increase_pct": 20,
+  "max_critical": 0,
+  "smoke_required": 3
+}
